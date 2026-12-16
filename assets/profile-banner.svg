@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Rohit Patil — Backend Engineer</title>
+  <desc id="desc">A dark navy portfolio banner with electric blue and cyan network geometry. Rohit Patil builds with Java, Spring Boot, distributed systems, and data structures.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="1" stop-color="#0b1930"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#397df5" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#56d6e8" stop-opacity=".62"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#9bbce8" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#217bff" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#217bff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="18" fill="url(#grid)"/>
+  <ellipse cx="1000" cy="170" rx="290" ry="230" fill="url(#glow)"/>
+  <path d="M0 308H1200" stroke="#7ea8db" stroke-opacity=".12"/>
+  <path d="M620 0V360M780 0V360M940 0V360M1100 0V360" stroke="#7ea8db" stroke-opacity=".06"/>
+  <g fill="none" stroke="url(#line)" stroke-width="1.5">
+    <path d="M720 88L850 144L978 70L1095 135L1160 82"/>
+    <path d="M720 88L748 208L850 144L905 248L1010 176L1095 135"/>
+    <path d="M748 208L835 292L905 248L1010 300L1090 236L1160 266"/>
+    <path d="M850 144L1010 176L1090 236"/>
+    <path d="M905 248L1010 176L1095 135"/>
+    <path d="M1010 300L1010 176"/>
+  </g>
+  <g fill="#081526" stroke="#56d6e8" stroke-width="2">
+    <circle cx="720" cy="88" r="5"/><circle cx="850" cy="144" r="6"/>
+    <circle cx="978" cy="70" r="4"/><circle cx="1095" cy="135" r="6"/>
+    <circle cx="1160" cy="82" r="4"/><circle cx="748" cy="208" r="4"/>
+    <circle cx="905" cy="248" r="6"/><circle cx="1010" cy="176" r="8"/>
+    <circle cx="1090" cy="236" r="4"/><circle cx="1160" cy="266" r="5"/>
+    <circle cx="835" cy="292" r="4"/><circle cx="1010" cy="300" r="5"/>
+  </g>
+  <circle cx="1010" cy="176" r="17" fill="none" stroke="#397df5" stroke-opacity=".45"/>
+  <rect x="64" y="52" width="4" height="24" rx="2" fill="#56d6e8"/>
+  <text x="82" y="69" fill="#91a9c7" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" letter-spacing="3">ENGINEERING / 01</text>
+  <text x="64" y="158" fill="#eef5ff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="61" font-weight="700" letter-spacing="-2">Rohit Patil</text>
+  <text x="67" y="202" fill="#8fc7ff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="23" font-weight="500">Backend Engineer  /  Java Developer</text>
+  <text x="67" y="250" fill="#b5c5da" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16">Java  ·  Spring Boot  ·  Distributed Systems  ·  DSA</text>
+  <text x="67" y="326" fill="#6f89a9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" letter-spacing="2">SECURE FLOWS  /  CONSISTENT DATA  /  SYSTEMS THAT HOLD</text>
+</svg>

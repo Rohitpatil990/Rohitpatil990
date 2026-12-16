@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280" role="img" aria-labelledby="title desc">
+  <title id="title">UPI Mesh Pro</title>
+  <desc id="desc">Encrypted payment packet and simulated relay nodes on a dark blue technical grid.</desc>
+  <defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9bbce8" stroke-opacity=".06"/></pattern><linearGradient id="b" x2="1" y2="1"><stop stop-color="#081321"/><stop offset="1" stop-color="#102440"/></linearGradient></defs>
+  <rect width="640" height="280" rx="14" fill="url(#b)"/><rect width="640" height="280" rx="14" fill="url(#g)"/><path d="M34 34H606" stroke="#56d6e8" stroke-opacity=".4"/>
+  <text x="36" y="62" fill="#78a1c8" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">01 / PAYMENT SYSTEMS</text>
+  <text x="36" y="222" fill="#eef5ff" font-family="Arial,sans-serif" font-size="26" font-weight="700">UPI Mesh Pro</text>
+  <text x="36" y="248" fill="#9db1ca" font-family="Arial,sans-serif" font-size="13">Encrypted packet  ·  idempotent settlement</text>
+  <g fill="none" stroke="#4aa5ff" stroke-width="2"><path d="M373 116L465 82L546 132L477 204L373 178L465 82"/><path d="M373 116L477 204L546 132"/></g>
+  <rect x="438" y="113" width="68" height="46" rx="8" fill="#102b4b" stroke="#56d6e8" stroke-width="1.5"/>
+  <path d="M459 130v-5a7 7 0 0 1 14 0v5m-17 0h20v16h-20z" fill="none" stroke="#8fdcff" stroke-width="2"/>
+  <g fill="#0b1c31" stroke="#56d6e8" stroke-width="2"><circle cx="373" cy="116" r="8"/><circle cx="465" cy="82" r="7"/><circle cx="546" cy="132" r="8"/><circle cx="477" cy="204" r="7"/><circle cx="373" cy="178" r="6"/></g>
+</svg>

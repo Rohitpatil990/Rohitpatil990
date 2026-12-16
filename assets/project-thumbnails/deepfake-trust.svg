@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280" role="img" aria-labelledby="title desc">
+  <title id="title">Deepfake Trust Platform</title>
+  <desc id="desc">Image, video, and audio analysis represented by media frames, a signal, and an explainable heat map.</desc>
+  <defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9bbce8" stroke-opacity=".06"/></pattern><linearGradient id="b" x2="1" y2="1"><stop stop-color="#081321"/><stop offset="1" stop-color="#102440"/></linearGradient></defs>
+  <rect width="640" height="280" rx="14" fill="url(#b)"/><rect width="640" height="280" rx="14" fill="url(#g)"/><path d="M34 34H606" stroke="#56d6e8" stroke-opacity=".4"/>
+  <text x="36" y="62" fill="#78a1c8" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">05 / MEDIA FORENSICS</text>
+  <text x="36" y="222" fill="#eef5ff" font-family="Arial,sans-serif" font-size="24" font-weight="700">Deepfake Trust</text>
+  <text x="36" y="248" fill="#9db1ca" font-family="Arial,sans-serif" font-size="13">Media analysis  ·  explainability  ·  evidence</text>
+  <rect x="378" y="82" width="68" height="92" rx="8" fill="#0c1d30" stroke="#397df5"/>
+  <rect x="390" y="94" width="44" height="34" rx="4" fill="#17395e"/><circle cx="412" cy="111" r="9" fill="#56d6e8" fill-opacity=".55"/>
+  <path d="M390 139h43m-43 9h30m-30 9h37" stroke="#7092b4" stroke-width="3" stroke-linecap="round"/>
+  <rect x="468" y="82" width="104" height="92" rx="8" fill="#0c1d30" stroke="#397df5"/>
+  <rect x="481" y="96" width="78" height="50" rx="5" fill="#102a46"/>
+  <path d="M500 122l16-12v24z" fill="#56d6e8"/><path d="M481 154h78" stroke="#56d6e8" stroke-opacity=".45"/>
+  <path d="M378 210h194" stroke="#2d567d" stroke-width="2"/>
+  <path d="M388 210l10-9 10 18 11-27 12 35 12-24 10 13 13-21 10 18 11-8 12 12 11-20 11 13 11-9" fill="none" stroke="#56d6e8" stroke-width="2"/>
+  <circle cx="500" cy="121" r="23" fill="none" stroke="#397df5" stroke-opacity=".45"/>
+</svg>
