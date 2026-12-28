@@ -78,15 +78,11 @@ I'm Rohit Patil, a third-year Electronics and Computer Science undergraduate at 
   <a href="https://leetcode.com/u/rohit_patil_897/">
     <img src="https://img.shields.io/badge/LeetCode-Knight%20(1644)-orange?style=for-the-badge&amp;logo=leetcode&amp;logoColor=white" alt="LeetCode Knight 1644" />
   </a>
-  <a href="https://codeforces.com/profile/rohit_patil_897">
-    <img src="https://img.shields.io/badge/Codeforces-Newbie%20(825)-blue?style=for-the-badge&amp;logo=codeforces&amp;logoColor=white" alt="Codeforces Newbie 825" />
-  </a>
 </p>
 
 | Platform | Achievement | Rating / Statistics |
 |:---|:---|:---|
 | [LeetCode](https://leetcode.com/u/rohit_patil_897/) | **Knight** | `1,644` rating · `347` solved (`114` Easy / `201` Medium / `32` Hard) · Top `19.33%` |
-| [Codeforces](https://codeforces.com/profile/rohit_patil_897) | Newbie | `825` rating · `27` distinct problems accepted |
 
 <p align="center">
   <a href="https://leetcode.com/u/rohit_patil_897/">
@@ -101,8 +97,7 @@ I'm Rohit Patil, a third-year Electronics and Computer Science undergraduate at 
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/rohit_patil_897/">LeetCode</a> •
-  <a href="https://codeforces.com/profile/rohit_patil_897">Codeforces</a>
+  <a href="https://leetcode.com/u/rohit_patil_897/">View LeetCode Profile →</a>
 </p>
 
 ---
@@ -114,24 +109,24 @@ I'm Rohit Patil, a third-year Electronics and Computer Science undergraduate at 
 ### 1. [JobWallah](https://github.com/Rohitpatil990/JobWallah) – Full-Stack Career Platform
 `Java 21` `Spring Boot` `React 19` `MySQL 8 / TiDB` `Spring Data JPA` `Flyway` `JWT` `Docker`
 
-- Active Java 21 / Spring Boot REST API (`backend-springboot/`) migrated from an earlier Node.js reference (`backend/`), paired with a React 19 SPA and Docker Compose setup.
-- Layered controller → service → repository design with Flyway migrations (`V1__init_schema.sql`, `V2__analysis_cache.sql`) and startup Hibernate validation.
-- HttpOnly JWT cookie authentication with BCrypt hashing, Apache PDFBox resume export, and Springdoc OpenAPI documentation.
+- Active Java 21 / Spring Boot REST API (`backend-springboot/`, verified by **27/27 local backend tests**) migrated from Node.js/MongoDB (`backend/`), paired with a React 19 SPA and Docker Compose setup.
+- Layered controller → service → repository design with a **10-table Flyway schema** (`V1__init_schema.sql`, `V2__analysis_cache.sql`), transactional services, and owner-scoped data access.
+- Blocked malformed AI output from resume match scores via PDFBox extraction and Gemini response validation; Google Jobs search via SerpAPI with HTTPS-only apply links and server-side quota enforcement.
 - <sub>Optional integrations (SerpAPI, Gemini, Razorpay, SMTP) require server-side keys and are disabled by default.</sub>
 
 ### 2. [CodeMitra](https://github.com/Rohitpatil990/CodeMitra-SpringBoot) – AI LeetCode Interview Assistant
 `Java 21` `Spring Boot 3.5` `MongoDB 7` `Redis 7` `Chrome Extension MV3` `JWT` `Gemini API`
 
-- Secured Spring Boot API and Chrome Extension popup for coding hints, debugging, explanations, Big-O complexity analysis, and DSA pattern detection.
-- Separate HMAC signing keys for 15-minute access and 7-day refresh cookies with `jti` claims, CSRF protection (`X-XSRF-TOKEN`), and atomic MongoDB `updateFirst` refresh-token rotation using SHA-256 pre-hashed BCrypt digests.
-- Fail-closed Redis atomic Lua rate limiters (per IP and hashed email), 24-hour SHA-256 response caching, zero-dependency AST markdown parser (no `dangerouslySetInnerHTML`), and unit/MockMvc/integration tests (`mvn verify`).
+- Shipped 5 Gemini-powered coding features (verified by **54/54 backend** and **14/14 extension tests** passing locally) by migrating the backend to Java 21 Spring Boot.
+- Prevented concurrent refresh-token reuse (verified by a concurrency test) via single-use hashed token rotation with conditional MongoDB `updateFirst` updates and CSRF-protected cookie JWT sessions.
+- Capped AI requests at **20/min per IP** with atomic Redis Lua rate limiting and served repeat queries from a **24-hour SHA-256 response cache**; zero-dependency AST markdown parser (no `dangerouslySetInnerHTML`).
 
 ### 3. [UPI Mesh Pro](https://github.com/Rohitpatil990/upi-mesh-pro) – Offline-First Payment Prototype
 `Java 17` `Spring Boot 3.3` `Spring Data JPA` `PostgreSQL 16` `React 18` `Docker`
 
-- Explores encrypted payment packet ingestion and ledger consistency with hybrid RSA-2048 (OAEP-SHA256) + AES-256-GCM encryption, digital signatures, and freshness checks.
-- Hash-based idempotency keyed on `SHA-256(ciphertext)` backed by a unique DB constraint, deterministic lock ordering, and a durable PostgreSQL retry queue with optimistic locking and exponential backoff.
-- Includes a 6-rule risk-scoring engine and Dijkstra / BFS route selection over a **simulated** relay topology (native Bluetooth / Wi-Fi Direct transport is not implemented).
+- Prevented duplicate settlement when **3 simulated bridge nodes** upload one packet concurrently (JUnit-tested) using SHA-256 idempotency, a unique DB constraint, and ordered account locks with optimistic versioning.
+- Secured packets with RSA-OAEP + AES-256-GCM encryption and retried transient failures up to **5 times** via a DB-backed queue with capped, jittered exponential backoff.
+- Packaged with Docker Compose, **Kubernetes manifests**, **Prometheus metrics**, and rule-based fraud checks (mesh relay is **simulated in software**; native Bluetooth / Wi-Fi Direct transport is not implemented).
 
 ### Other Selected Work
 
@@ -220,9 +215,6 @@ I'm Rohit Patil, a third-year Electronics and Computer Science undergraduate at 
   </a>
   <a href="https://leetcode.com/u/rohit_patil_897/">
     <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="38" alt="LeetCode" />
-  </a>
-  <a href="https://codeforces.com/profile/rohit_patil_897">
-    <img src="https://cdn.simpleicons.org/codeforces/1F8ACB" width="38" alt="Codeforces" />
   </a>
 </p>
 
