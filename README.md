@@ -1,202 +1,209 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Rohit Patil — Backend Engineer and Java Developer, focused on Spring Boot, distributed systems, and data structures." width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Rohit Patil — Backend Engineer working with Java, Spring Boot, distributed systems, and data structures." width="100%" />
+</p>
+
+<h1 align="center">Rohit Patil</h1>
+
+<p align="center">
+  <strong>Software Engineer &nbsp;|&nbsp; Backend Development &nbsp;|&nbsp; Java &amp; Spring Boot &nbsp;|&nbsp; Data Structures &amp; Algorithms</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Rohitpatil990">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://leetcode.com/u/rohit_patil_897/">LeetCode</a>
+  <a href="https://leetcode.com/u/rohit_patil_897/">LeetCode (Knight · 1,644)</a>
   &nbsp;·&nbsp;
   <a href="https://codeforces.com/profile/rohit_patil_897">Codeforces</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Rohitpatil990?tab=repositories">Repositories</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:rohitpa0417@gmail.com">Email</a>
 </p>
 
 <p align="center">
-  <a href="#profile">PROFILE</a>
+  <a href="#about">About</a>
   &nbsp;·&nbsp;
-  <a href="#experience">EXPERIENCE</a>
+  <a href="#experience">Experience</a>
   &nbsp;·&nbsp;
-  <a href="#achievements">ACHIEVEMENTS</a>
+  <a href="#achievements">Achievements</a>
   &nbsp;·&nbsp;
-  <a href="#selected-work">SELECTED WORK</a>
+  <a href="#competitive-programming">Competitive Programming</a>
   &nbsp;·&nbsp;
-  <a href="#systems-notes">SYSTEMS NOTES</a>
+  <a href="#featured-projects">Projects</a>
   &nbsp;·&nbsp;
-  <a href="#technical-toolkit">SKILLS</a>
+  <a href="#technical-skills">Skills</a>
   &nbsp;·&nbsp;
-  <a href="#competitive-programming">CONTESTS</a>
+  <a href="#github-activity">GitHub</a>
   &nbsp;·&nbsp;
-  <a href="#github-activity">GITHUB</a>
-  &nbsp;·&nbsp;
-  <a href="#open-source">OPEN SOURCE</a>
-  &nbsp;·&nbsp;
-  <a href="#contact">CONTACT</a>
+  <a href="#contact">Contact</a>
 </p>
 
 ---
 
-## Profile
+## About
 
-I’m pursuing a B.Tech in Electronics and Computer Science at Fr. C. Rodrigues College of Engineering, graduating in 2028. My focus is backend engineering with Java and Spring Boot, supported by Data Structures and Algorithms practice. I’m especially interested in distributed systems, system design, and the details that keep data consistent.
+I'm an Electronics and Computer Science undergraduate at **Fr. C. Rodrigues College of Engineering, Mumbai** (graduating in 2028), after completing a Diploma in Computer Engineering.
 
-My projects include a payment-ingestion prototype, a Java vector search engine, and web and mobile applications.
+My work focuses on backend engineering with **Java and Spring Boot**. I care about the parts of a system that keep data reliable — authentication, caching, rate limiting, database schemas, transactions, and idempotency. Alongside project development, I practice Data Structures and Algorithms regularly on LeetCode (**Knight**, 1,644 rating) and contribute upstream to open-source Android repositories.
+
+**Focused on:** Backend Engineering · Java &amp; Spring Boot · Distributed Systems · Database Design · API Security · System Design
+
+---
 
 ## Experience
 
-<table>
-  <tbody>
-    <tr>
-      <td width="24%" valign="top"><code>MAY — JUL 2026</code></td>
-      <td valign="top"><strong>Web Developer Intern</strong><br />Fostride Technologies</td>
-    </tr>
-    <tr>
-      <td width="24%" valign="top"><code>JAN — MAR 2024</code></td>
-      <td valign="top"><strong>Software Development Intern</strong><br />EKEEDA · Java-based development</td>
-    </tr>
-  </tbody>
-</table>
+### Web Developer Intern — Fostride Technologies
+`May 2026 – Jul 2026` &nbsp;|&nbsp; React · Next.js · TypeScript
+
+- Built manager and staff workflows for PULSE, an IoT waste-monitoring dashboard.
+- Implemented device mapping, alert handling, worker assignment, and route-management features.
+- Added middleware-based route protection across authenticated dashboard views.
+
+### Open-Source Contributor — AnkiDroid
+`Jun 2025 – Jul 2025` &nbsp;|&nbsp; Kotlin · Gradle · Android
+
+- **Merged:** [PR #19844](https://github.com/ankidroid/Anki-Android/pull/19844) — replaced deprecated Kotlin compiler `jvmTarget` configuration in `Anki-Android`.
+- **Closed (not merged):** [PR #19849](https://github.com/ankidroid/Anki-Android/pull/19849) (`TabLayout` `doOnTabSelected` extension) and [PR #19858](https://github.com/ankidroid/Anki-Android/pull/19858) (deprecated WebView file-scheme cookie cleanup).
+
+### Software Development Intern — EKEEDA
+`Jan 2024 – Mar 2024` &nbsp;|&nbsp; Java · JDBC · MySQL · Swing / AWT
+
+- Built employee, attendance, and payroll backend modules on a 3NF-normalised MySQL schema using Java and JDBC.
+- Identified N+1 query bottlenecks through query-plan analysis.
+
+---
 
 ## Achievements
 
-<table>
-  <tbody>
-    <tr>
-      <td width="50%" valign="top"><strong>RUNNER-UP</strong><br />VJTI HackXcelerate<br /><sub>2nd among 200+ teams</sub></td>
-      <td width="50%" valign="top"><strong>FINALIST</strong><br />Smart India Hackathon</td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top"><strong>WINNER</strong><br />WidgetAI Hackathon</td>
-      <td width="50%" valign="top"><strong>LEETCODE KNIGHT</strong><br />Competitive programming</td>
-    </tr>
-  </tbody>
-</table>
+- **Smart India Hackathon 2025** — Finalist.
+- **VJTI HackXcelerate** — Runner-up (2nd place among 200+ teams).
+- **WidgetAI Hackathon** — Winner.
+- **LeetCode Knight** — 1,644 contest rating (top 19.33% globally).
+- **Diploma in Computer Engineering** — 9.01 / 10 GPA (90.11%), institute top 5% and scholarship recipient.
 
-## Selected work
+---
 
-<table>
-  <tbody>
-    <tr>
-      <td width="50%" valign="top">
-        <a href="https://github.com/Rohitpatil990/upi-mesh-pro"><img src="./assets/project-thumbnails/upi-mesh-pro.svg" width="100%" alt="Original illustration for UPI Mesh Pro: encrypted payment packets moving through a simulated relay mesh." /></a>
-        <h3><a href="https://github.com/Rohitpatil990/upi-mesh-pro">UPI Mesh Pro</a></h3>
-        <p>Explores safe payment processing when packets may travel through disconnected, untrusted relays. The backend simulates mesh forwarding and bridge ingestion.</p>
-        <p><strong>STACK</strong><br />Java 17 · Spring Boot · Spring Data JPA · React · PostgreSQL / H2</p>
-        <p><strong>ENGINEERING</strong><br />RSA-OAEP + AES-256-GCM with signatures · hash-based idempotency and unique DB constraint · transactional, locked account settlement</p>
-        <p><a href="https://github.com/Rohitpatil990/upi-mesh-pro">Repository ↗</a></p>
-      </td>
-      <td width="50%" valign="top">
-        <a href="https://github.com/Rohitpatil990/VectorDB-Java"><img src="./assets/project-thumbnails/vectordb-java.svg" width="100%" alt="Original illustration for VectorDB-Java: a vector graph, nearest-neighbor path, and retrieval pipeline." /></a>
-        <h3><a href="https://github.com/Rohitpatil990/VectorDB-Java">VectorDB-Java</a></h3>
-        <p>Explores nearest-neighbor search and local retrieval-augmented generation in a small Java application.</p>
-        <p><strong>STACK</strong><br />Java · Ollama · HTML · CSS · JavaScript</p>
-        <p><strong>ENGINEERING</strong><br />Compares HNSW, KD-Tree, and brute force on demo vectors · chunks and embeds documents with Ollama into an HNSW index · retrieves context for local answer generation</p>
-        <p><a href="https://github.com/Rohitpatil990/VectorDB-Java">Repository ↗</a></p>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <a href="https://github.com/Rohitpatil990/frcrce-events"><img src="./assets/project-thumbnails/frcrce-events.svg" width="100%" alt="Original illustration for FRCRCE Events: event cards connected to registration and attendance flows." /></a>
-        <h3><a href="https://github.com/Rohitpatil990/frcrce-events">FRCRCE Events</a></h3>
-        <p>Replaces disconnected campus event administration with a role-based proposal-to-certificate workflow.</p>
-        <p><strong>STACK</strong><br />Node.js · Express · MongoDB · PDFKit</p>
-        <p><strong>ENGINEERING</strong><br />Admin, faculty, and student workflows · approval and capacity-aware registration with waitlist · attendance and PDF certificates</p>
-        <p><a href="https://github.com/Rohitpatil990/frcrce-events">Repository ↗</a> &nbsp;·&nbsp; <a href="https://frcrce-events.vercel.app/">Hosted login preview ↗</a></p>
-      </td>
-      <td width="50%" valign="top">
-        <a href="https://github.com/Rohitpatil990/OnlySands-Mobile-Application"><img src="./assets/project-thumbnails/onlysands.svg" width="100%" alt="Original illustration for OnlySands: sand sample measurements, location data, and sensor events." /></a>
-        <h3><a href="https://github.com/Rohitpatil990/OnlySands-Mobile-Application">OnlySands</a></h3>
-        <p>Provides a mobile view of sand-sample measurements, collection locations, and sensor events.</p>
-        <p><strong>STACK</strong><br />Flutter · Dart · Supabase · Provider · Google Maps</p>
-        <p><strong>ENGINEERING</strong><br />Sample metrics and paginated search · map-based sample details · Supabase Realtime sensor events with demo mode</p>
-        <p><a href="https://github.com/Rohitpatil990/OnlySands-Mobile-Application">Repository ↗</a></p>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <a href="https://github.com/Rohitpatil990/deepfake-trust-platform"><img src="./assets/project-thumbnails/deepfake-trust.svg" width="100%" alt="Original illustration for Deepfake Trust Platform: media inputs, explainable analysis, and forensic reporting." /></a>
-        <h3><a href="https://github.com/Rohitpatil990/deepfake-trust-platform">Deepfake Trust Platform</a></h3>
-        <p>Prototypes media authenticity analysis across images, video, and audio, with explainability and forensic reports.</p>
-        <p><strong>STACK</strong><br />Python · FastAPI · PyTorch · OpenCV · Librosa</p>
-        <p><strong>ENGINEERING</strong><br />ResNet50 image analysis with Grad-CAM · sampled video-frame and audio-feature analysis · weighted trust score and SHA-256 integrity metadata</p>
-        <p><a href="https://github.com/Rohitpatil990/deepfake-trust-platform">Repository ↗</a></p>
-      </td>
-      <td width="50%" valign="top">
-        <a href="https://github.com/Rohitpatil990/BMP-Messanger"><img src="./assets/project-thumbnails/bmp-messenger.svg" width="100%" alt="Original illustration for BMP Messenger: two users exchanging real-time messages." /></a>
-        <h3><a href="https://github.com/Rohitpatil990/BMP-Messanger">BMP Messenger</a></h3>
-        <p>Provides one-to-one Android messaging with Firebase-backed accounts and realtime chat.</p>
-        <p><strong>STACK</strong><br />Java · Android · Firebase Authentication · Firebase Realtime Database · XML</p>
-        <p><strong>ENGINEERING</strong><br />Login and registration · profile setup · realtime messages with timestamps and delivery status</p>
-        <p><a href="https://github.com/Rohitpatil990/BMP-Messanger">Repository ↗</a></p>
-      </td>
-    </tr>
-  </tbody>
-</table>
+## Competitive Programming
 
-## Systems notes
+| Platform | Rank / Title | Highlights | Profile |
+|:---|:---|:---|:---|
+| **LeetCode** | **Knight** | `1,644` contest rating · `347` solved · `247`-day max streak | [rohit_patil_897](https://leetcode.com/u/rohit_patil_897/) |
+| **Codeforces** | Newbie | `825` rating · `27` distinct problems accepted | [rohit_patil_897](https://codeforces.com/profile/rohit_patil_897) |
 
-### UPI Mesh Pro · packet to ledger
+### LeetCode Breakdown *(Snapshot · 28 Dec 2026)*
 
-<p><img src="./assets/upi-mesh-architecture.svg" width="100%" alt="UPI Mesh Pro flow: signed encrypted packet, simulated relays, bridge ingestion, atomic idempotency, validation, risk assessment, and transactional ledger settlement. The relay is simulated; native Bluetooth or Wi-Fi Direct transport is not implemented." /></p>
+| Metric | Value | Difficulty | Solved |
+|:---|---:|:---|---:|
+| Problems solved | `347` | Easy | `114` |
+| Contest rating | `1,644` (`Knight`) | Medium | `201` |
+| Global contest ranking | `170,976 / 897,632` (Top `19.33%`) | Hard | `32` |
+| Contests attended | `9` | Active days | `322` |
+| Profile rank | `427,192` | Max streak | `247 days` |
+| Submissions (past year) | `962` | Primary language | `Java` |
 
-The relay path shown here is a **backend simulation**, not native Bluetooth or Wi-Fi Direct transport. On ingestion, an atomic idempotency claim rejects duplicates before crypto work; verified packets proceed through risk checks to a transactional account update and ledger write. A unique packet-hash constraint is the final duplicate guard.
+**Top problem-solving topics:**
+- **Advanced:** Dynamic Programming (`61`) · Union Find (`13`) · Divide and Conquer (`10`)
+- **Intermediate:** Hash Table (`70`) · Binary Search (`43`) · Math (`34`)
+- **Fundamental:** Array (`195`) · String (`72`) · Sorting (`49`)
 
-### VectorDB-Java · document to answer
+**2026 Milestones:** 200 Days Badge 2026 · Annual Badge 2026 · 100 Days Badge 2026
 
-<p><img src="./assets/vectordb-architecture.svg" width="100%" alt="VectorDB-Java flow: text is chunked and embedded through Ollama into an HNSW document index; questions are embedded, relevant chunks are retrieved, and Ollama generates an answer. Demo vectors can also use HNSW, KD-Tree, or brute force." /></p>
+<p align="center">
+  <a href="https://leetcode.com/u/rohit_patil_897/">
+    <img src="https://leetcard.jacoblin.cool/rohit_patil_897?theme=dark&amp;font=DM%20Mono&amp;ext=contest" alt="Live LeetCode stats card for rohit_patil_897" />
+  </a>
+</p>
 
-The repository keeps the demo-vector algorithms distinct from its document path: real document embeddings are indexed with HNSW, while the demo collection can compare HNSW, KD-Tree, and brute force. Ollama runs locally for embedding and generation.
+<sub>If the dynamic LeetCode card is temporarily unavailable or rate-limited, the verified snapshot table above reflects my 28 Dec 2026 profile. Codeforces data was checked on 28 Dec 2026 via the public Codeforces API.</sub>
 
-## Technical toolkit
+---
 
-<p><strong>Programming languages</strong><br /><img src="https://skillicons.dev/icons?i=java,python,c,cpp,dart,javascript&amp;perline=6" height="42" alt="Java, Python, C, C++, Dart, and JavaScript" /><br /><sub>Java · Python · C · C++ · Dart · JavaScript</sub></p>
+## Featured Projects
 
-<p><strong>Backend development</strong><br /><img src="https://skillicons.dev/icons?i=spring,nodejs&amp;perline=6" height="42" alt="Spring Boot and Node.js" /><br /><sub>Spring Boot · Spring Data JPA · Spring Security · Node.js · Express · REST APIs</sub></p>
+### 1. [JobWallah](https://github.com/Rohitpatil990/JobWallah)
+Full-stack career toolkit for building PDF resumes, searching jobs, and tracking applications.
 
-<p><strong>Databases</strong><br /><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,firebase&amp;perline=6" height="42" alt="PostgreSQL, MySQL, MongoDB, Supabase, and Firebase" /><br /><sub>PostgreSQL · H2 · MySQL · MongoDB · Supabase · Firebase Realtime Database</sub></p>
+`Java 21` · `Spring Boot` · `React 19` · `MySQL 8 / TiDB` · `Flyway` · `JWT` · `Docker`
 
-<p><strong>Computer science fundamentals</strong><br /><sub>Data Structures and Algorithms · Object-Oriented Programming · DBMS · Operating Systems · Computer Networks</sub></p>
+- Controller → service → repository Spring Boot API with Flyway schema migrations and startup Hibernate validation.
+- HttpOnly JWT cookie authentication with BCrypt password hashing, Apache PDFBox resume export, and Springdoc OpenAPI documentation.
+- Docker Compose setup for local MySQL 8, Spring Boot API, and Vite frontend; backend tests (`mvn test`) and frontend checks included.
 
-<p><strong>Engineering concepts</strong><br /><sub>Concurrency · transactions · idempotency · cryptographic request handling · nearest-neighbor search</sub></p>
+<sub>Optional third-party integrations (SerpAPI job search, Gemini suggestions, Razorpay checkout, SMTP reminders) require server-side environment keys and are disabled by default.</sub>
 
-<p><strong>Developer tools</strong><br /><img src="https://skillicons.dev/icons?i=git,docker,maven,idea,androidstudio,ollama&amp;perline=6" height="42" alt="Git, Docker, Maven, IntelliJ IDEA, Android Studio, and Ollama" /><br /><sub>Git · GitHub · Docker · Maven · IntelliJ IDEA · Android Studio · Ollama</sub></p>
+### 2. [CodeMitra](https://github.com/Rohitpatil990/CodeMitra-SpringBoot)
+AI-assisted LeetCode interview helper pairing a Java 21 / Spring Boot API with a Manifest V3 Chrome Extension.
 
-## Competitive programming
+`Java 21` · `Spring Boot 3.5` · `MongoDB 7` · `Redis 7` · `Chrome Extension MV3` · `JWT` · `Gemini API`
 
-<table>
-  <tbody>
-    <tr>
-      <td width="50%" valign="top"><a href="https://leetcode.com/u/rohit_patil_897/"><strong>LeetCode ↗</strong></a><br /><code>323</code> problems solved<br />Contest rating <code>1,576</code><br /><sub>Profile snapshot · 16 Dec 2026</sub></td>
-      <td width="50%" valign="top"><a href="https://codeforces.com/profile/rohit_patil_897"><strong>Codeforces ↗</strong></a><br /><code>825</code> rating · Newbie<br /><code>27</code> distinct problems accepted<br /><sub>Profile snapshot · 16 Dec 2026</sub></td>
-    </tr>
-  </tbody>
-</table>
+- Separate HMAC signing keys for 15-minute access and 7-day refresh JWT cookies with unique `jti` claims, CSRF protection (`X-XSRF-TOKEN`), and SHA-256 pre-hashed BCrypt refresh-token rotation using atomic MongoDB `updateFirst`.
+- Fail-closed Redis atomic Lua rate limiters for login (per IP and hashed email) and AI endpoints, plus 24-hour SHA-256 keyed response caching.
+- Zero-dependency AST markdown parser in the extension avoids `dangerouslySetInnerHTML`; includes unit, MockMvc, and opt-in MongoDB/Redis integration tests (`mvn verify`).
 
-## GitHub activity
+### 3. [UPI Mesh Pro](https://github.com/Rohitpatil990/upi-mesh-pro)
+Offline-first payment-ingestion prototype exploring encrypted packet handling, idempotency, and ledger consistency.
 
-<table>
-  <tbody>
-    <tr>
-      <td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api?username=Rohitpatil990&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0B1220&amp;title_color=73B7FF&amp;icon_color=56D6E8&amp;text_color=C8D4E3" width="100%" alt="Dynamically generated GitHub profile statistics for Rohit Patil" /></td>
-      <td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohitpatil990&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0B1220&amp;title_color=73B7FF&amp;text_color=C8D4E3" width="100%" alt="Dynamically generated language distribution for Rohit Patil's public repositories" /></td>
-    </tr>
-  </tbody>
-</table>
+`Java 17` · `Spring Boot 3.3` · `Spring Data JPA` · `PostgreSQL 16` · `React 18` · `Docker`
 
-<p align="center"><img src="https://streak-stats.demolab.com?user=Rohitpatil990&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0B1220&amp;ring=73B7FF&amp;fire=56D6E8&amp;currStreakLabel=C8D4E3" width="72%" alt="Dynamically generated GitHub contribution streak for Rohit Patil" /></p>
+- Hybrid RSA-2048 (OAEP-SHA256) + AES-256-GCM encrypted packets with digital signatures and freshness checks.
+- Hash-based idempotency keyed on `SHA-256(ciphertext)` backed by a unique database constraint, deterministic lock ordering, and a durable PostgreSQL retry queue with optimistic locking and exponential backoff.
+- Includes a 6-rule risk-scoring engine and Dijkstra / BFS route selection over a **simulated** relay topology.
 
-<p align="center"><img src="https://ghchart.rshah.org/5c8db8/Rohitpatil990" width="100%" alt="GitHub contributions by day for Rohit Patil" /></p>
+<sub>Note: Device-to-device forwarding is simulated in software on the backend. Native Bluetooth / Wi-Fi Direct transport is not implemented, and this prototype does not solve real-world offline UPI double-spending.</sub>
 
-These public-data cards are generated by external services and may be rate-limited. If a card is unavailable, the source of truth remains the [GitHub profile and contribution history](https://github.com/Rohitpatil990).
+<details>
+<summary><strong>Architecture diagram — UPI Mesh Pro (simulated relay to ledger)</strong></summary>
+<br />
+<p><img src="./assets/upi-mesh-architecture.svg" width="100%" alt="UPI Mesh Pro packet ingestion flow: encrypted packet, simulated relays, atomic idempotency check, risk scoring, and transactional ledger settlement." /></p>
+</details>
 
-## Open source
+### Other Selected Work
 
-**AnkiDroid · 1 merged, 2 closed without merge**
+| Project | Stack | Summary | Links |
+|:---|:---|:---|:---|
+| **VectorDB-Java** | `Java` · `HNSW` · `KD-Tree` · `Ollama` | Implements HNSW, KD-Tree, and brute-force search behind a REST API, paired with a local 768D Ollama RAG pipeline. | [Repository](https://github.com/Rohitpatil990/VectorDB-Java) |
+| **FRCRCE Events** | `Node.js` · `Express` · `MongoDB` · `PDFKit` | Role-based campus event portal with proposals, approvals, capacity-aware waitlists, attendance, and PDF certificates. | [Repository](https://github.com/Rohitpatil990/frcrce-events) · [Preview](https://frcrce-events.vercel.app/) |
+| **Deepfake Trust Platform** | `Python` · `FastAPI` · `PyTorch` · `OpenCV` | Experimental multi-modal prototype (image, video, audio) with Grad-CAM overlays and SHA-256 metadata. | [Repository](https://github.com/Rohitpatil990/deepfake-trust-platform) |
+| **OnlySands** | `Flutter` · `Dart` · `Supabase` · `Google Maps` | Mobile viewer for sand-sample measurements, collection sites, and Supabase Realtime sensor events. | [Repository](https://github.com/Rohitpatil990/OnlySands-Mobile-Application) |
 
-- **Merged** — [#19844 · Replace deprecated Kotlin `jvmTarget`](https://github.com/ankidroid/Anki-Android/pull/19844)
-- **Closed, not merged** — [#19858 · WebView file-scheme cookie change](https://github.com/ankidroid/Anki-Android/pull/19858)
-- **Closed, not merged** — [#19849 · `TabLayout` selection helper](https://github.com/ankidroid/Anki-Android/pull/19849)
+<details>
+<summary><strong>Architecture diagram — VectorDB-Java (indexing &amp; RAG path)</strong></summary>
+<br />
+<p><img src="./assets/vectordb-architecture.svg" width="100%" alt="VectorDB-Java architecture: text chunked and embedded via Ollama into an HNSW index for local question answering, separate from demo search algorithm comparisons." /></p>
+</details>
+
+---
+
+## Technical Skills
+
+| Category | Technologies |
+|:---|:---|
+| **Languages** | Java · Python · C · C++ · JavaScript · TypeScript · Kotlin · Dart |
+| **Backend &amp; APIs** | Spring Boot · Spring Security · Spring Data JPA · Node.js · Express.js · FastAPI · REST APIs |
+| **Databases &amp; Cache** | PostgreSQL · MySQL / TiDB · MongoDB · Redis · H2 · Supabase · Firebase |
+| **Tools &amp; Platforms** | Git · GitHub · Docker · Maven · Flyway · JUnit 5 · IntelliJ IDEA · Android Studio · Ollama |
+| **CS Fundamentals** | Data Structures &amp; Algorithms · OOP · DBMS · Operating Systems · Computer Networks |
+| **Engineering Concepts** | Transactions · Concurrency · Idempotency · API Security (JWT/CSRF) · Caching · Database Consistency · System Design |
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/5c8db8/Rohitpatil990" width="100%" alt="GitHub contribution chart for Rohitpatil990" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Rohitpatil990&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0B1220&amp;ring=73B7FF&amp;fire=56D6E8&amp;currStreakLabel=C8D4E3" width="68%" alt="GitHub contribution streak stats for Rohitpatil990" />
+</p>
+
+<sub>Public activity checked 1–28 Dec 2026: 19 public contributions across 5 active days, focused on <code>CodeMitra-SpringBoot</code>, <code>JobWallah</code>, and this profile repository. External stats cards may be rate-limited; the authoritative source is my <a href="https://github.com/Rohitpatil990">GitHub profile</a>.</sub>
+
+---
 
 ## Contact
 
-For engineering or project conversations, [GitHub](https://github.com/Rohitpatil990) is the best way to reach me. You can also find my problem-solving profiles on [LeetCode](https://leetcode.com/u/rohit_patil_897/) and [Codeforces](https://codeforces.com/profile/rohit_patil_897/).
+For software engineering roles, internships, or technical conversations:
 
-<p align="center"><sub>Build deliberately. Make the system easier to trust.</sub></p>
+- **Email:** [rohitpa0417@gmail.com](mailto:rohitpa0417@gmail.com)
+- **GitHub:** [github.com/Rohitpatil990](https://github.com/Rohitpatil990)
+- **LeetCode:** [leetcode.com/u/rohit_patil_897](https://leetcode.com/u/rohit_patil_897/)
+- **Codeforces:** [codeforces.com/profile/rohit_patil_897](https://codeforces.com/profile/rohit_patil_897)
