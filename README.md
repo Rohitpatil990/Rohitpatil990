@@ -7,7 +7,7 @@
 </h3>
 
 <p align="center">
-  <code>Java &amp; Spring Boot</code> &nbsp;·&nbsp; <code>Distributed Systems</code> &nbsp;·&nbsp; <code>LeetCode Knight (1,644)</code> &nbsp;·&nbsp; <code>Open Source</code>
+  <code>Java &amp; Spring Boot</code> &nbsp;·&nbsp; <code>Distributed Systems</code> &nbsp;·&nbsp; <code>LeetCode Knight (1,644)</code> &nbsp;·&nbsp; <a href="https://rohitpatil-opal.vercel.app/"><strong>Portfolio ↗</strong></a>
 </p>
 
 <p align="center">
@@ -218,6 +218,7 @@ I'm Rohit Patil, a third-year Electronics and Computer Science undergraduate at 
   </a>
 </p>
 
+- 🌐 Portfolio: [rohitpatil-opal.vercel.app](https://rohitpatil-opal.vercel.app/)
 - 📧 Email: **rohitpa0417@gmail.com**
 - 💼 LinkedIn: [Rohit Patil](https://www.linkedin.com/in/rohitpatil990/)
 - 🐙 GitHub: [Rohitpatil990](https://github.com/Rohitpatil990)
