@@ -106,7 +106,7 @@ I'm Rohit Patil, a third-year Electronics and Computer Science undergraduate at 
 
 ## 🚀 Featured Projects
 
-### 1. [JobWallah](https://github.com/Rohitpatil990/JobWallah) – Full-Stack Career Platform
+### 1. [JobWallah](https://github.com/Rohitpatil990/JobWallah) – Full-Stack Career Platform &nbsp;·&nbsp; [Live Preview ↗](https://jobwallah-frontend-co4l.onrender.com/)
 `Java 21` `Spring Boot` `React 19` `MySQL 8 / TiDB` `Spring Data JPA` `Flyway` `JWT` `Docker`
 
 - Active Java 21 / Spring Boot REST API (`backend-springboot/`, verified by **27/27 local backend tests**) migrated from Node.js/MongoDB (`backend/`), paired with a React 19 SPA and Docker Compose setup.
